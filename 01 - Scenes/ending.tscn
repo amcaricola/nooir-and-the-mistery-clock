@@ -1,0 +1,74 @@
+[gd_scene load_steps=3 format=3 uid="uid://cw266dcpsfamy"]
+
+[ext_resource type="Script" uid="uid://bp7487v48cqvq" path="res://02 - Scripts/ending_records.gd" id="1_j0pfo"]
+[ext_resource type="Texture2D" uid="uid://dfhnetgal3s1x" path="res://03 - sprites/sceen.png" id="1_j3bdy"]
+
+[node name="ending records" type="CanvasLayer"]
+script = ExtResource("1_j0pfo")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_j3bdy")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Control"]
+offset_left = 178.0
+offset_top = 21.0
+offset_right = 258.0
+offset_bottom = 47.0
+theme_override_font_sizes/font_size = 16
+text = "Nooir"
+
+[node name="Label2" type="Label" parent="Control"]
+offset_left = 148.0
+offset_top = 42.0
+offset_right = 284.0
+offset_bottom = 56.0
+theme_override_font_sizes/font_size = 8
+text = "The Mistery Clock"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="Control"]
+offset_left = 142.0
+offset_top = 82.0
+offset_right = 294.0
+offset_bottom = 96.0
+theme_override_font_sizes/font_size = 8
+text = "THANKS FOR PLAYING!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="Control"]
+offset_left = 153.0
+offset_top = 117.0
+offset_right = 289.0
+offset_bottom = 131.0
+theme_override_font_sizes/font_size = 8
+text = "Rooms traversed:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="counter" type="Label" parent="Control"]
+unique_name_in_owner = true
+offset_left = 144.0
+offset_top = 135.0
+offset_right = 296.0
+offset_bottom = 170.0
+theme_override_font_sizes/font_size = 16
+text = "192"
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://c1bdt7bm6cl0s"
+path="res://.godot/imported/patio-cat.dialogue-5d41f6821f9209e24d6cfd20eb9263c1.tres"
+
+[deps]
+
+source_file="res://08 - Dialogue/patio-cat.dialogue"
+dest_files=["res://.godot/imported/patio-cat.dialogue-5d41f6821f9209e24d6cfd20eb9263c1.tres"]
+
+[params]
+
+defaults=true

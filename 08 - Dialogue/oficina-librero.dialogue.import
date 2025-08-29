@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://duewui3v2mrgn"
+path="res://.godot/imported/oficina-librero.dialogue-0e4d434cc04367ea7cc1abb7c0c4514c.tres"
+
+[deps]
+
+source_file="res://08 - Dialogue/oficina-librero.dialogue"
+dest_files=["res://.godot/imported/oficina-librero.dialogue-0e4d434cc04367ea7cc1abb7c0c4514c.tres"]
+
+[params]
+
+defaults=true

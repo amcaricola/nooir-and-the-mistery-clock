@@ -1,0 +1,61 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="nooir and the mistery mansion"
+run/main_scene="uid://c10132srqndx5"
+config/features=PackedStringArray("4.4", "Forward Plus")
+boot_splash/show_image=false
+boot_splash/fullsize=false
+boot_splash/use_filter=false
+config/icon="res://icon.svg"
+
+[autoload]
+
+GlobalData="*res://02 - Scripts/Global_data.gd"
+DialogueManager="*res://addons/dialogue_manager/dialogue_manager.gd"
+
+[debug]
+
+gdscript/warnings/untyped_declaration=2
+
+[display]
+
+window/size/viewport_width=320
+window/size/viewport_height=180
+window/size/window_width_override=640
+window/size/window_height_override=360
+window/stretch/mode="viewport"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/dialogue_manager/plugin.cfg", "res://addons/script-ide/plugin.cfg")
+
+[gui]
+
+theme/custom_font="uid://neqm6t8rdr0"
+
+[internationalization]
+
+locale/translations_pot_files=PackedStringArray("res://08 - Dialogue/test dialog.dialogue", "res://08 - Dialogue/patio-box.dialogue", "res://08 - Dialogue/patio-cat.dialogue", "res://08 - Dialogue/oficina-librero.dialogue", "res://08 - Dialogue/oficina-escritorio.dialogue", "res://08 - Dialogue/baño-tub.dialogue", "res://08 - Dialogue/baño-trash.dialogue", "res://08 - Dialogue/cuarto-Wardrobe.dialogue", "res://08 - Dialogue/cuarto-bed.dialogue", "res://08 - Dialogue/sala-relog.dialogue", "res://08 - Dialogue/sala-table.dialogue", "res://08 - Dialogue/cocina-refrigerador.dialogue", "res://08 - Dialogue/cocina-Phone.dialogue", "res://08 - Dialogue/Final-Dialog.dialogue")
+
+[layer_names]
+
+2d_render/layer_1="player"
+2d_render/layer_2="floor"
+2d_render/layer_10="teleport"
+2d_physics/layer_1="player"
+2d_physics/layer_2="floor"
+2d_physics/layer_8="interactable"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0

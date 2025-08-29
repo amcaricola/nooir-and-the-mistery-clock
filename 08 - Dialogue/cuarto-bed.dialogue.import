@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cauixt2v7yb83"
+path="res://.godot/imported/cuarto-bed.dialogue-382e11a1039a9294c0ebdd7a0c1501b3.tres"
+
+[deps]
+
+source_file="res://08 - Dialogue/cuarto-bed.dialogue"
+dest_files=["res://.godot/imported/cuarto-bed.dialogue-382e11a1039a9294c0ebdd7a0c1501b3.tres"]
+
+[params]
+
+defaults=true

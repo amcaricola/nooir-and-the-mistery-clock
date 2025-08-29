@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://3qyn48fq2ppg"
+path="res://.godot/imported/baño-tub.dialogue-a68a349e5475182d24baf3bcd0c8786d.tres"
+
+[deps]
+
+source_file="res://08 - Dialogue/baño-tub.dialogue"
+dest_files=["res://.godot/imported/baño-tub.dialogue-a68a349e5475182d24baf3bcd0c8786d.tres"]
+
+[params]
+
+defaults=true

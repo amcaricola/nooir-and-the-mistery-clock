@@ -1,0 +1,67 @@
+[gd_scene load_steps=9 format=3 uid="uid://enct14s7mwsw"]
+
+[ext_resource type="PackedScene" uid="uid://de7o4hmwbi88i" path="res://01 - Scenes/teleport area.tscn" id="1_5x1qd"]
+[ext_resource type="PackedScene" uid="uid://cotubal80m6xy" path="res://01 - Scenes/map Scene.tscn" id="2_ap046"]
+[ext_resource type="PackedScene" uid="uid://cscbwa23vi750" path="res://01 - Scenes/notification_ballom.tscn" id="2_kck8e"]
+[ext_resource type="PackedScene" uid="uid://jspa05kagu37" path="res://01 - Scenes/player.tscn" id="3_kck8e"]
+[ext_resource type="PackedScene" uid="uid://dqnnckvroik5r" path="res://01 - Scenes/interactable_object.tscn" id="5_kck8e"]
+[ext_resource type="Resource" uid="uid://c4gkitv8vyial" path="res://08 - Dialogue/test dialog.dialogue" id="6_3yvxo"]
+[ext_resource type="PackedScene" uid="uid://deq5a6yucau4v" path="res://01 - Scenes/player_ui.tscn" id="7_45f3a"]
+[ext_resource type="PackedScene" uid="uid://b3irp2hymg2l4" path="res://01 - Scenes/window.tscn" id="8_ct4w8"]
+
+[node name="TEST" type="Node2D"]
+
+[node name="map Scene" parent="." instance=ExtResource("2_ap046")]
+
+[node name="window" parent="." instance=ExtResource("8_ct4w8")]
+position = Vector2(99, 48)
+size = 2
+
+[node name="window2" parent="." instance=ExtResource("8_ct4w8")]
+position = Vector2(273, -15)
+size = 3
+
+[node name="Teleport area1" parent="." node_paths=PackedStringArray("teleport_to") instance=ExtResource("1_5x1qd")]
+position = Vector2(304, 129)
+teleport_to = NodePath("../get to area 1")
+
+[node name="Notification Ballom" parent="Teleport area1" instance=ExtResource("2_kck8e")]
+text_for_label = "next area"
+
+[node name="Teleport area2" parent="." node_paths=PackedStringArray("teleport_to") instance=ExtResource("1_5x1qd")]
+position = Vector2(310, 332)
+teleport_to = NodePath("../get to area 1")
+
+[node name="Teleport area3" parent="." node_paths=PackedStringArray("teleport_to") instance=ExtResource("1_5x1qd")]
+position = Vector2(308, 525)
+teleport_to = NodePath("../get to area 1")
+
+[node name="get to area 1" parent="." instance=ExtResource("1_5x1qd")]
+position = Vector2(16, 128)
+sprite_is_visible = false
+
+[node name="Notification Ballom" parent="get to area 1" instance=ExtResource("2_kck8e")]
+text_for_label = "cant go back"
+
+[node name="get to area 2" parent="." instance=ExtResource("1_5x1qd")]
+position = Vector2(12, 332)
+sprite_is_visible = false
+
+[node name="get to area 3" parent="." instance=ExtResource("1_5x1qd")]
+position = Vector2(10, 526)
+sprite_is_visible = false
+
+[node name="player" parent="." instance=ExtResource("3_kck8e")]
+z_index = 999
+position = Vector2(55, 128)
+
+[node name="interactable object" parent="." instance=ExtResource("5_kck8e")]
+position = Vector2(243, 113)
+dialogue = ExtResource("6_3yvxo")
+
+[node name="Notification Ballom" parent="interactable object" instance=ExtResource("2_kck8e")]
+text_for_label = "Phone"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="player Ui" parent="CanvasLayer" instance=ExtResource("7_45f3a")]

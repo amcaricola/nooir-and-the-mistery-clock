@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dg2pkfqxet6on"
+path="res://.godot/imported/cocina-refrigerador.dialogue-5ea1e9ddeb5677ada61c0ea1ee38e955.tres"
+
+[deps]
+
+source_file="res://08 - Dialogue/cocina-refrigerador.dialogue"
+dest_files=["res://.godot/imported/cocina-refrigerador.dialogue-5ea1e9ddeb5677ada61c0ea1ee38e955.tres"]
+
+[params]
+
+defaults=true

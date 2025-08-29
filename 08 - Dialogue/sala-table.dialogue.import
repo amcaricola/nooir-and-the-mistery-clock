@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://x5byfkmgkioe"
+path="res://.godot/imported/sala-table.dialogue-cdbe5ab237d62466a5efc5982db18b4a.tres"
+
+[deps]
+
+source_file="res://08 - Dialogue/sala-table.dialogue"
+dest_files=["res://.godot/imported/sala-table.dialogue-cdbe5ab237d62466a5efc5982db18b4a.tres"]
+
+[params]
+
+defaults=true

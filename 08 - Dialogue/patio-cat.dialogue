@@ -1,0 +1,27 @@
+~ Morning
+Cat: Meow!
+=> END
+
+
+~ Noon
+Nooir: 
+=> END
+
+~ Night
+Cat:  Grrrr!
+- Leave it alone 
+	if GlobalData.has_key == false
+		Nooir: looks hungry...
+	else
+		cat: Meow!
+		Nooir: seems happy now!
+	 => END
+- Give fish [if GlobalData.has_fish == true]
+	Cat: Meooow!
+	Nooir: Here you go
+	the cat dropped a something...
+	- Get it [if GlobalData.has_key == false]
+		set GlobalData.has_key = true
+		Nooir: a Key, this may be important!!
+		=> END
+=> END

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://c7ugujhnihopo"
+path="res://.godot/imported/cuarto-Wardrobe.dialogue-695b9ebb78528a2dd543cb48e0033932.tres"
+
+[deps]
+
+source_file="res://08 - Dialogue/cuarto-Wardrobe.dialogue"
+dest_files=["res://.godot/imported/cuarto-Wardrobe.dialogue-695b9ebb78528a2dd543cb48e0033932.tres"]
+
+[params]
+
+defaults=true

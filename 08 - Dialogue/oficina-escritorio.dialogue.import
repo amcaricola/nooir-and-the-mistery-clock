@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://chi862d335fk2"
+path="res://.godot/imported/oficina-escritorio.dialogue-88284ce411c4f2af3c38a0a7d0ef4fa1.tres"
+
+[deps]
+
+source_file="res://08 - Dialogue/oficina-escritorio.dialogue"
+dest_files=["res://.godot/imported/oficina-escritorio.dialogue-88284ce411c4f2af3c38a0a7d0ef4fa1.tres"]
+
+[params]
+
+defaults=true

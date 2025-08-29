@@ -1,0 +1,312 @@
+[gd_scene load_steps=6 format=3 uid="uid://4myismecosf2"]
+
+[ext_resource type="Texture2D" uid="uid://dfhnetgal3s1x" path="res://03 - sprites/sceen.png" id="1_auhs0"]
+[ext_resource type="Script" uid="uid://daehd3qkhv2p7" path="res://02 - Scripts/start_game.gd" id="1_ne8cg"]
+[ext_resource type="Theme" uid="uid://bxxcmysqvct5n" path="res://99 - othe addons/new_theme.tres" id="2_2mwdj"]
+[ext_resource type="Texture2D" uid="uid://c4nregqktmg5u" path="res://03 - sprites/tutorial 1.png" id="3_c4st1"]
+[ext_resource type="Texture2D" uid="uid://dwukjinh7b5qh" path="res://03 - sprites/tutorial 2.png" id="4_7k1ak"]
+
+[node name="CanvasLayer" type="CanvasLayer"]
+
+[node name="startGame" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ne8cg")
+
+[node name="TextureRect" type="TextureRect" parent="startGame"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_auhs0")
+expand_mode = 1
+
+[node name="intro" type="Control" parent="startGame"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="startGame/intro"]
+layout_mode = 0
+offset_left = 178.0
+offset_top = 21.0
+offset_right = 258.0
+offset_bottom = 47.0
+theme_override_font_sizes/font_size = 16
+text = "Nooir"
+
+[node name="Label2" type="Label" parent="startGame/intro"]
+layout_mode = 0
+offset_left = 148.0
+offset_top = 42.0
+offset_right = 284.0
+offset_bottom = 56.0
+theme_override_font_sizes/font_size = 8
+text = "The Mistery Clock"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="start" type="Button" parent="startGame/intro"]
+custom_minimum_size = Vector2(50, 25)
+layout_mode = 0
+offset_left = 171.0
+offset_top = 84.0
+offset_right = 261.0
+offset_bottom = 109.0
+focus_neighbor_left = NodePath("../right-TL")
+focus_neighbor_right = NodePath("../center-TL")
+theme = ExtResource("2_2mwdj")
+keep_pressed_outside = true
+text = "Start"
+
+[node name="size 1" type="Button" parent="startGame/intro"]
+custom_minimum_size = Vector2(50, 25)
+layout_mode = 0
+offset_left = 15.0
+offset_top = 139.0
+offset_right = 105.0
+offset_bottom = 164.0
+focus_neighbor_left = NodePath("../right-TL")
+focus_neighbor_right = NodePath("../center-TL")
+theme = ExtResource("2_2mwdj")
+keep_pressed_outside = true
+text = "320 * 180"
+
+[node name="size 2" type="Button" parent="startGame/intro"]
+custom_minimum_size = Vector2(50, 25)
+layout_mode = 0
+offset_left = 117.0
+offset_top = 139.0
+offset_right = 207.0
+offset_bottom = 164.0
+focus_neighbor_left = NodePath("../right-TL")
+focus_neighbor_right = NodePath("../center-TL")
+theme = ExtResource("2_2mwdj")
+keep_pressed_outside = true
+text = "640 * 360"
+
+[node name="size 3" type="Button" parent="startGame/intro"]
+custom_minimum_size = Vector2(50, 25)
+layout_mode = 0
+offset_left = 216.0
+offset_top = 139.0
+offset_right = 306.0
+offset_bottom = 164.0
+focus_neighbor_left = NodePath("../right-TL")
+focus_neighbor_right = NodePath("../center-TL")
+theme = ExtResource("2_2mwdj")
+keep_pressed_outside = true
+text = "1280 * 720"
+
+[node name="instructions 1" type="Control" parent="startGame"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="next i1" type="Button" parent="startGame/instructions 1"]
+custom_minimum_size = Vector2(50, 25)
+layout_mode = 0
+offset_left = 26.0
+offset_top = 140.0
+offset_right = 116.0
+offset_bottom = 165.0
+focus_neighbor_left = NodePath("../right-TL")
+focus_neighbor_right = NodePath("../center-TL")
+theme = ExtResource("2_2mwdj")
+keep_pressed_outside = true
+text = "next"
+
+[node name="TextureRect" type="TextureRect" parent="startGame/instructions 1"]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 12.0
+offset_right = 137.0
+offset_bottom = 120.0
+texture = ExtResource("3_c4st1")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="startGame/instructions 1"]
+layout_mode = 0
+offset_left = 146.0
+offset_top = 7.0
+offset_right = 305.0
+offset_bottom = 37.0
+theme_override_font_sizes/font_size = 8
+text = "Your mission is to find the homicide weapon."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Label2" type="Label" parent="startGame/instructions 1"]
+layout_mode = 0
+offset_left = 142.0
+offset_top = 48.0
+offset_right = 301.0
+offset_bottom = 78.0
+theme_override_font_sizes/font_size = 8
+text = "You can interact with every popup using \"Space key\""
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Label3" type="Label" parent="startGame/instructions 1"]
+layout_mode = 0
+offset_left = 147.0
+offset_top = 89.0
+offset_right = 306.0
+offset_bottom = 130.0
+theme_override_font_sizes/font_size = 8
+text = "Take note of the time, it's important for certain events."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Label4" type="Label" parent="startGame/instructions 1"]
+layout_mode = 0
+offset_left = 145.0
+offset_top = 137.0
+offset_right = 304.0
+offset_bottom = 178.0
+theme_override_font_sizes/font_size = 8
+text = "Once you enter the next room, you can't go back"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="instructions 2" type="Control" parent="startGame"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="next i2" type="Button" parent="startGame/instructions 2"]
+custom_minimum_size = Vector2(50, 25)
+layout_mode = 0
+offset_left = 120.0
+offset_top = 144.0
+offset_right = 210.0
+offset_bottom = 169.0
+focus_neighbor_left = NodePath("../right-TL")
+focus_neighbor_right = NodePath("../center-TL")
+theme = ExtResource("2_2mwdj")
+keep_pressed_outside = true
+text = "next"
+
+[node name="TextureRect" type="TextureRect" parent="startGame/instructions 2"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 15.0
+offset_right = 151.0
+offset_bottom = 115.0
+texture = ExtResource("4_7k1ak")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="startGame/instructions 2"]
+layout_mode = 0
+offset_left = 153.0
+offset_top = 18.0
+offset_right = 312.0
+offset_bottom = 48.0
+theme_override_font_sizes/font_size = 8
+text = "Pressing \"Z\" will open the timeline control loop."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Label2" type="Label" parent="startGame/instructions 2"]
+layout_mode = 0
+offset_left = 153.0
+offset_top = 59.0
+offset_right = 312.0
+offset_bottom = 89.0
+theme_override_font_sizes/font_size = 8
+text = "In this panel, you can rearrange the room order"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Label3" type="Label" parent="startGame/instructions 2"]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 102.0
+offset_right = 310.0
+offset_bottom = 141.0
+theme_override_font_sizes/font_size = 8
+text = "Changing rooms will help you find clues. Note that rooms in the timeline are time-locked."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="instructions 3" type="Control" parent="startGame"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="play" type="Button" parent="startGame/instructions 3"]
+custom_minimum_size = Vector2(50, 25)
+layout_mode = 0
+offset_left = 118.0
+offset_top = 143.0
+offset_right = 208.0
+offset_bottom = 168.0
+focus_neighbor_left = NodePath("../right-TL")
+focus_neighbor_right = NodePath("../center-TL")
+theme = ExtResource("2_2mwdj")
+keep_pressed_outside = true
+text = "Play"
+
+[node name="TextureRect" type="TextureRect" parent="startGame/instructions 3"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 15.0
+offset_right = 151.0
+offset_bottom = 115.0
+texture = ExtResource("4_7k1ak")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="startGame/instructions 3"]
+layout_mode = 0
+offset_left = 153.0
+offset_top = 22.0
+offset_right = 312.0
+offset_bottom = 85.0
+theme_override_font_sizes/font_size = 8
+text = "use \"Left-click\"  to rearrange rooms, allowing you to visit them in different time periods"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Label2" type="Label" parent="startGame/instructions 3"]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 101.0
+offset_right = 300.0
+offset_bottom = 136.0
+theme_override_font_sizes/font_size = 8
+text = "For example: rearrange the yard to view it at noon or night and discover new details"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2

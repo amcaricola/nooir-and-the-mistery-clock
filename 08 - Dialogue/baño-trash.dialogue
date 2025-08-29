@@ -1,0 +1,20 @@
+~ Morning
+Nooir: Just trash
+=> END
+
+
+~ Noon
+Nooir:Nothing but junk.
+=> END
+
+~ Night
+
+Nooir: There's a crumpled note with a locksmith's number on it.
+- take number [if GlobalData.has_number == false]
+	set GlobalData.has_number = true
+	Nooir: I should call from the kitchen phone in the morning.
+- leave [if GlobalData.has_number == true]
+	Nooir: I already have the number...
+	Nooir: I should call from the kitchen phone in the morning.
+
+=> END

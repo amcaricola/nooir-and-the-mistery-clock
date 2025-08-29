@@ -1,0 +1,18 @@
+~ Morning
+Nooir: some sew items and a shirt beneath your bed.
+- check? [if GlobalData.has_clock_needle == false]
+	Nooir: Whoa!... there's something shiny under the shirt. 
+	set GlobalData.has_clock_needle = true
+	You've found a large clock needle!
+- leave [if GlobalData.has_clock_needle == true]
+	Nooir: i already have the large clock needle, lets check to the clock!
+=> END
+
+
+~ Noon
+Nooir:A bed
+=> END
+
+~ Night
+Nooir: A place to crash
+=> END

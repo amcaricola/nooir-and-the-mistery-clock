@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://b6bhmbma6pqid"
+path="res://.godot/imported/patio-box.dialogue-b182edbd057e1f5cf290505b4cea2779.tres"
+
+[deps]
+
+source_file="res://08 - Dialogue/patio-box.dialogue"
+dest_files=["res://.godot/imported/patio-box.dialogue-b182edbd057e1f5cf290505b4cea2779.tres"]
+
+[params]
+
+defaults=true

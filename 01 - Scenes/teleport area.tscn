@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://de7o4hmwbi88i"]
+
+[ext_resource type="Script" uid="uid://cjf2c0wm6jsa1" path="res://02 - Scripts/teleport_area.gd" id="1_xqogs"]
+[ext_resource type="Texture2D" uid="uid://ddg46fl13xusi" path="res://03 - sprites/door.png" id="2_i8kqs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k7y1e"]
+size = Vector2(32, 64)
+
+[node name="Teleport area" type="Node2D"]
+script = ExtResource("1_xqogs")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+scale = Vector2(2, 2)
+texture = ExtResource("2_i8kqs")
+
+[node name="Area2D" type="Area2D" parent="."]
+unique_name_in_owner = true
+light_mask = 512
+collision_layer = 128
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("RectangleShape2D_k7y1e")

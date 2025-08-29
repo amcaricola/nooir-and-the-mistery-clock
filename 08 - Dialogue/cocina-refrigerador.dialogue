@@ -1,0 +1,17 @@
+~ Morning
+Nooir: some fish in the freezer, might be useful later...
+- take one? [if GlobalData.has_fish == false]
+	set GlobalData.has_fish = true
+	Nooir: just in case...
+- pass [if GlobalData.has_fish == true]
+	Nooir: i dont need another one...
+=> END
+
+
+~ Noon
+Nooir: No, nothing noteworthy in the fridge.
+=> END
+
+~ Night
+Nooir: Nah, just the usual stuff in the fridge.
+=> END

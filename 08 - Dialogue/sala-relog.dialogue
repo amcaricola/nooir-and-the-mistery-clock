@@ -1,0 +1,33 @@
+~ Morning
+Nooir: A broken clock: no long hand, but a visible keyhole. Perhaps it’s fixable?
+- check long hand [if GlobalData.long_hand_repaired == false]
+	- Repair long hand [if GlobalData.has_clock_needle == true]
+		set GlobalData.long_hand_repaired = true
+		Nooir: Repaired!
+		=> END
+	- Pass 
+		Nooir: Nothing to do
+- check keyhole [if GlobalData.use_key == false]
+	Nooir: hmm
+	- Move long Hand [if GlobalData.long_hand_repaired == true]
+		Nooir: done!
+		- Insert key [if GlobalData.has_key == true]
+			set GlobalData.use_key = true
+			set GlobalData.end = true
+			Nooir: Poison. It always comes back to poison. Case closed, sweetheart
+			=> END
+	- Pass 
+		Nooir: Nothing to do
+=> END
+
+
+~ Noon
+Nooir: This clock is missing its long hand and appears to have a keyhole.
+Nooir: Something tells me I'll need brighter light for this examination.
+=> END
+
+~ Night
+Nooir:An antique, classic clock—it seems to be hiding something...
+Nooir:Better wait until daylight to inspect this...
+
+=> END

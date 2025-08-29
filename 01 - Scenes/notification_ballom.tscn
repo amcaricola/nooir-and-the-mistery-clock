@@ -1,0 +1,37 @@
+[gd_scene load_steps=3 format=3 uid="uid://cscbwa23vi750"]
+
+[ext_resource type="Script" uid="uid://vgacu6ntjl6c" path="res://02 - Scripts/notification_ballom.gd" id="1_7iu1y"]
+[ext_resource type="Theme" uid="uid://bxxcmysqvct5n" path="res://99 - othe addons/new_theme.tres" id="1_ch145"]
+
+[node name="Notification Ballom" type="Control"]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+theme = ExtResource("1_ch145")
+script = ExtResource("1_7iu1y")
+text_for_label = "this it a new text"
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+custom_minimum_size = Vector2(80, 30)
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -56.0
+offset_top = -40.0
+offset_right = 56.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="PanelContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 20)
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+text = "sample 
+text"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2

@@ -1,0 +1,252 @@
+[gd_scene load_steps=23 format=3 uid="uid://b6pn16pb01dfk"]
+
+[ext_resource type="PackedScene" uid="uid://cotubal80m6xy" path="res://01 - Scenes/map Scene.tscn" id="1_4h01j"]
+[ext_resource type="Script" uid="uid://crmjlyunu74bq" path="res://gameplay_scene.gd" id="1_485u2"]
+[ext_resource type="PackedScene" uid="uid://b3irp2hymg2l4" path="res://01 - Scenes/window.tscn" id="1_itk6q"]
+[ext_resource type="PackedScene" uid="uid://de7o4hmwbi88i" path="res://01 - Scenes/teleport area.tscn" id="4_2k1qx"]
+[ext_resource type="PackedScene" uid="uid://bk7nnyiei2m71" path="res://01 - Scenes/cat.tscn" id="5_ovc2q"]
+[ext_resource type="PackedScene" uid="uid://deq5a6yucau4v" path="res://01 - Scenes/player_ui.tscn" id="5_sup4q"]
+[ext_resource type="Resource" uid="uid://3qyn48fq2ppg" path="res://08 - Dialogue/baño-tub.dialogue" id="6_3xxtw"]
+[ext_resource type="PackedScene" uid="uid://c2axh0imqv4xa" path="res://01 - Scenes/timeloop_control.tscn" id="6_7e22q"]
+[ext_resource type="Resource" uid="uid://chi862d335fk2" path="res://08 - Dialogue/oficina-escritorio.dialogue" id="6_ce1c4"]
+[ext_resource type="Resource" uid="uid://x5byfkmgkioe" path="res://08 - Dialogue/sala-table.dialogue" id="6_gqvhe"]
+[ext_resource type="Resource" uid="uid://dg2pkfqxet6on" path="res://08 - Dialogue/cocina-refrigerador.dialogue" id="6_kfe3u"]
+[ext_resource type="PackedScene" uid="uid://cscbwa23vi750" path="res://01 - Scenes/notification_ballom.tscn" id="6_y42q2"]
+[ext_resource type="Resource" uid="uid://c7ugujhnihopo" path="res://08 - Dialogue/cuarto-Wardrobe.dialogue" id="6_yiowo"]
+[ext_resource type="Resource" uid="uid://boifyo0d38d5r" path="res://08 - Dialogue/sala-relog.dialogue" id="7_2qnl1"]
+[ext_resource type="PackedScene" uid="uid://dqnnckvroik5r" path="res://01 - Scenes/interactable_object.tscn" id="7_57uaq"]
+[ext_resource type="Resource" uid="uid://vrhvm550myx3" path="res://08 - Dialogue/baño-trash.dialogue" id="7_l3ex7"]
+[ext_resource type="Resource" uid="uid://cauixt2v7yb83" path="res://08 - Dialogue/cuarto-bed.dialogue" id="8_2qnl1"]
+[ext_resource type="Resource" uid="uid://dl6ycss8l6pab" path="res://08 - Dialogue/cocina-Phone.dialogue" id="8_6lqaq"]
+[ext_resource type="Resource" uid="uid://duewui3v2mrgn" path="res://08 - Dialogue/oficina-librero.dialogue" id="8_l3ex7"]
+[ext_resource type="Texture2D" uid="uid://b1jdrr5l73yos" path="res://03 - sprites/Sprite-0001.png" id="8_to20u"]
+[ext_resource type="Resource" uid="uid://c1bdt7bm6cl0s" path="res://08 - Dialogue/patio-cat.dialogue" id="8_v808q"]
+[ext_resource type="Resource" uid="uid://b6bhmbma6pqid" path="res://08 - Dialogue/patio-box.dialogue" id="9_2tqjw"]
+
+[node name="Gameplay Scene" type="Node2D"]
+script = ExtResource("1_485u2")
+
+[node name="window" parent="." instance=ExtResource("1_itk6q")]
+position = Vector2(160, 1696)
+size = 3
+
+[node name="map Scene" parent="." instance=ExtResource("1_4h01j")]
+
+[node name="Windows" type="Node" parent="."]
+
+[node name="window" parent="Windows" instance=ExtResource("1_itk6q")]
+position = Vector2(149, 77)
+size = 2
+
+[node name="window2" parent="Windows" instance=ExtResource("1_itk6q")]
+position = Vector2(96, 376)
+
+[node name="window3" parent="Windows" instance=ExtResource("1_itk6q")]
+position = Vector2(227, 376)
+
+[node name="window4" parent="Windows" instance=ExtResource("1_itk6q")]
+position = Vector2(201, 708)
+
+[node name="window5" parent="Windows" instance=ExtResource("1_itk6q")]
+position = Vector2(237, 1034)
+size = 0
+
+[node name="window6" parent="Windows" instance=ExtResource("1_itk6q")]
+position = Vector2(119, 1349)
+
+[node name="Cocina" type="Node" parent="."]
+
+[node name="ancla_to_cocina" parent="Cocina" instance=ExtResource("4_2k1qx")]
+unique_name_in_owner = true
+position = Vector2(18, 121)
+sprite_is_visible = false
+
+[node name="teleport_cocina" parent="Cocina" instance=ExtResource("4_2k1qx")]
+unique_name_in_owner = true
+position = Vector2(304, 125)
+
+[node name="Notification Ballom" parent="Cocina/teleport_cocina" instance=ExtResource("6_y42q2")]
+text_for_label = "Next Area"
+
+[node name="Refrigerator" parent="Cocina" instance=ExtResource("7_57uaq")]
+position = Vector2(50, 117)
+dialogue = ExtResource("6_kfe3u")
+sprite_is_visible = false
+
+[node name="Notification Ballom" parent="Cocina/Refrigerator" instance=ExtResource("6_y42q2")]
+text_for_label = "Refrigerator"
+
+[node name="phone" parent="Cocina" instance=ExtResource("7_57uaq")]
+position = Vector2(243, 116)
+dialogue = ExtResource("8_6lqaq")
+sprite_is_visible = false
+
+[node name="Notification Ballom" parent="Cocina/phone" instance=ExtResource("6_y42q2")]
+text_for_label = "Phone"
+
+[node name="Sala" type="Node" parent="."]
+
+[node name="ancla_to_sala" parent="Sala" instance=ExtResource("4_2k1qx")]
+unique_name_in_owner = true
+position = Vector2(18, 446)
+sprite_is_visible = false
+
+[node name="teleport_sala" parent="Sala" instance=ExtResource("4_2k1qx")]
+unique_name_in_owner = true
+position = Vector2(304, 449)
+
+[node name="Notification Ballom" parent="Sala/teleport_sala" instance=ExtResource("6_y42q2")]
+text_for_label = "Next Area"
+
+[node name="Console table" parent="Sala" instance=ExtResource("7_57uaq")]
+position = Vector2(190, 451)
+dialogue = ExtResource("6_gqvhe")
+sprite_is_visible = false
+
+[node name="Notification Ballom" parent="Sala/Console table" instance=ExtResource("6_y42q2")]
+text_for_label = "Console 
+table"
+
+[node name="clock" parent="Sala" instance=ExtResource("7_57uaq")]
+position = Vector2(242, 444)
+dialogue = ExtResource("7_2qnl1")
+sprite_is_visible = false
+
+[node name="Notification Ballom" parent="Sala/clock" instance=ExtResource("6_y42q2")]
+text_for_label = "Old Clock"
+
+[node name="Cuarto" type="Node" parent="."]
+
+[node name="ancla_to_cuarto" parent="Cuarto" instance=ExtResource("4_2k1qx")]
+unique_name_in_owner = true
+position = Vector2(18, 763)
+sprite_is_visible = false
+
+[node name="teleport_cuarto" parent="Cuarto" instance=ExtResource("4_2k1qx")]
+unique_name_in_owner = true
+position = Vector2(304, 767)
+
+[node name="Notification Ballom" parent="Cuarto/teleport_cuarto" instance=ExtResource("6_y42q2")]
+text_for_label = "Next Area"
+
+[node name="Wardrobe" parent="Cuarto" instance=ExtResource("7_57uaq")]
+position = Vector2(60, 756)
+dialogue = ExtResource("6_yiowo")
+sprite_is_visible = false
+
+[node name="Notification Ballom" parent="Cuarto/Wardrobe" instance=ExtResource("6_y42q2")]
+text_for_label = "Wardrobe"
+
+[node name="bed" parent="Cuarto" instance=ExtResource("7_57uaq")]
+position = Vector2(200, 771)
+dialogue = ExtResource("8_2qnl1")
+sprite_is_visible = false
+
+[node name="Notification Ballom" parent="Cuarto/bed" instance=ExtResource("6_y42q2")]
+text_for_label = "Bed"
+
+[node name="Baño" type="Node" parent="."]
+
+[node name="ancla_to_bano" parent="Baño" instance=ExtResource("4_2k1qx")]
+unique_name_in_owner = true
+position = Vector2(18, 1083)
+sprite_is_visible = false
+
+[node name="teleport_bano" parent="Baño" instance=ExtResource("4_2k1qx")]
+unique_name_in_owner = true
+position = Vector2(304, 1089)
+
+[node name="Notification Ballom" parent="Baño/teleport_bano" instance=ExtResource("6_y42q2")]
+text_for_label = "Next Area"
+
+[node name="tub" parent="Baño" instance=ExtResource("7_57uaq")]
+position = Vector2(67, 1090)
+dialogue = ExtResource("6_3xxtw")
+sprite_is_visible = false
+
+[node name="Notification Ballom" parent="Baño/tub" instance=ExtResource("6_y42q2")]
+text_for_label = "Tub"
+
+[node name="trash" parent="Baño" instance=ExtResource("7_57uaq")]
+position = Vector2(193, 1092)
+dialogue = ExtResource("7_l3ex7")
+sprite_is_visible = false
+
+[node name="Notification Ballom" parent="Baño/trash" instance=ExtResource("6_y42q2")]
+text_for_label = "Trash"
+
+[node name="Oficina" type="Node" parent="."]
+
+[node name="ancla_to_oficina" parent="Oficina" instance=ExtResource("4_2k1qx")]
+unique_name_in_owner = true
+position = Vector2(18, 1402)
+sprite_is_visible = false
+
+[node name="teleport_oficina" parent="Oficina" instance=ExtResource("4_2k1qx")]
+unique_name_in_owner = true
+position = Vector2(303, 1409)
+
+[node name="Notification Ballom" parent="Oficina/teleport_oficina" instance=ExtResource("6_y42q2")]
+text_for_label = "Next Area"
+
+[node name="desk" parent="Oficina" instance=ExtResource("7_57uaq")]
+position = Vector2(177, 1393)
+dialogue = ExtResource("6_ce1c4")
+sprite_is_visible = false
+
+[node name="Notification Ballom" parent="Oficina/desk" instance=ExtResource("6_y42q2")]
+text_for_label = "Desk"
+
+[node name="bookshelf" parent="Oficina" instance=ExtResource("7_57uaq")]
+position = Vector2(58, 1394)
+dialogue = ExtResource("8_l3ex7")
+sprite_is_visible = false
+
+[node name="Notification Ballom" parent="Oficina/bookshelf" instance=ExtResource("6_y42q2")]
+text_for_label = "Bookshelf"
+
+[node name="Patio" type="Node" parent="."]
+
+[node name="ancla_to_patio" parent="Patio" instance=ExtResource("4_2k1qx")]
+unique_name_in_owner = true
+position = Vector2(18, 1723)
+sprite_is_visible = false
+
+[node name="teleport_patio" parent="Patio" instance=ExtResource("4_2k1qx")]
+unique_name_in_owner = true
+position = Vector2(304, 1726)
+
+[node name="Notification Ballom" parent="Patio/teleport_patio" instance=ExtResource("6_y42q2")]
+text_for_label = "Next Area"
+
+[node name="cat" parent="Patio" instance=ExtResource("5_ovc2q")]
+unique_name_in_owner = true
+position = Vector2(167, 1738)
+dialogue = ExtResource("8_v808q")
+
+[node name="Notification Ballom" parent="Patio/cat" instance=ExtResource("6_y42q2")]
+text_for_label = "Cat"
+
+[node name="box" parent="Patio" instance=ExtResource("7_57uaq")]
+unique_name_in_owner = true
+position = Vector2(824, 1735)
+dialogue = ExtResource("9_2tqjw")
+imagen = ExtResource("8_to20u")
+
+[node name="Notification Ballom" parent="Patio/box" instance=ExtResource("6_y42q2")]
+text_for_label = "Broken 
+box"
+
+[node name="spawn_point" type="Node2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(22, 1715)
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="player Ui" parent="UI" instance=ExtResource("5_sup4q")]
+unique_name_in_owner = true
+
+[node name="timeloop control" parent="UI" node_paths=PackedStringArray("gameplay_scene") instance=ExtResource("6_7e22q")]
+unique_name_in_owner = true
+visible = false
+gameplay_scene = NodePath("../..")

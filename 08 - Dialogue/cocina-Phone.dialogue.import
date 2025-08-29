@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dl6ycss8l6pab"
+path="res://.godot/imported/cocina-Phone.dialogue-83c7a7b090726db07c265e1b47458221.tres"
+
+[deps]
+
+source_file="res://08 - Dialogue/cocina-Phone.dialogue"
+dest_files=["res://.godot/imported/cocina-Phone.dialogue-83c7a7b090726db07c265e1b47458221.tres"]
+
+[params]
+
+defaults=true

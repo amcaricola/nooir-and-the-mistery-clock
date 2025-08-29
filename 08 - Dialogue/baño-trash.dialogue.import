@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://vrhvm550myx3"
+path="res://.godot/imported/baño-trash.dialogue-a2865b754cabf90bd41fc843f572d017.tres"
+
+[deps]
+
+source_file="res://08 - Dialogue/baño-trash.dialogue"
+dest_files=["res://.godot/imported/baño-trash.dialogue-a2865b754cabf90bd41fc843f572d017.tres"]
+
+[params]
+
+defaults=true

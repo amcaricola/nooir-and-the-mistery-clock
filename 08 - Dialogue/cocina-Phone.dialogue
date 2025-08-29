@@ -1,0 +1,17 @@
+~ Morning
+Nooir: A phone... it would be interesting to call, if only I knew a number.
+- Call a locksmith.  [if GlobalData.has_number == true]
+	locksmith: Hello!
+	locksmith: Your package should arrive in your backyard by midday, according to the delivery service.
+	locksmith: Remember, you can always call us back if needed!"
+- Pass => END
+=> END
+
+
+~ Noon
+Nooir: Wait for the right moment to call.
+=> END
+
+~ Night
+Nooir: Maybe we should call later.
+=> END

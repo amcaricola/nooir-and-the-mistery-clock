@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://boifyo0d38d5r"
+path="res://.godot/imported/sala-relog.dialogue-aea9a819b44b6bf201f34b0118e732c1.tres"
+
+[deps]
+
+source_file="res://08 - Dialogue/sala-relog.dialogue"
+dest_files=["res://.godot/imported/sala-relog.dialogue-aea9a819b44b6bf201f34b0118e732c1.tres"]
+
+[params]
+
+defaults=true

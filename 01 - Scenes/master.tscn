@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://c10132srqndx5"]
+
+[ext_resource type="Script" uid="uid://br8lbss7fnn4v" path="res://02 - Scripts/master.gd" id="1_rjrao"]
+[ext_resource type="AudioStream" uid="uid://lff1kn5ksx0" path="res://05 - music/noir.mp3" id="2_wq1kc"]
+[ext_resource type="AudioStream" uid="uid://mak8mja6mepa" path="res://05 - music/switch34.ogg" id="3_50i4f"]
+
+[node name="Master" type="Node"]
+script = ExtResource("1_rjrao")
+
+[node name="music" type="AudioStreamPlayer" parent="."]
+unique_name_in_owner = true
+stream = ExtResource("2_wq1kc")
+volume_db = -10.0
+pitch_scale = 1.1
+autoplay = true
+
+[node name="sound" type="AudioStreamPlayer" parent="."]
+unique_name_in_owner = true
+stream = ExtResource("3_50i4f")
+volume_db = -8.0
+
+[node name="SceneController" type="Node2D" parent="."]
+unique_name_in_owner = true
